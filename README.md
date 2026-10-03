@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-<a href="https://linktr.ee/nai_music">Linktree</a> |
-<a href="https://discord.com/users/644085923943809043">Discord</a> |
-<a href="https://bandcamp.com/nai_dev">Bandcamp</a> |
-<a href="https://x.com/nnnaaiaii">X</a> |
-<a href="https://open.spotify.com/user/31oojozconl3ob3cgrlkqeomdrp4">Spotify</a> |
-<a href="https://www.reddit.com/user/k3gn/">Reddit</a> |
-<a href="mailto:kmru@tuta.io">Email</a>
+<a href="https://linktr.ee/nai_music"><img src="https://cdn.simpleicons.org/linktree" width="28" alt="Linktree" /></a>
+<a href="https://discord.com/users/644085923943809043"><img src="https://cdn.simpleicons.org/discord" width="28" alt="Discord" /></a>
+<a href="https://bandcamp.com/nai_dev"><img src="https://cdn.simpleicons.org/bandcamp" width="28" alt="Bandcamp" /></a>
+<a href="https://x.com/nnnaaiaii"><img src="https://cdn.simpleicons.org/x" width="28" alt="X" /></a>
+<a href="https://open.spotify.com/user/31oojozconl3ob3cgrlkqeomdrp4"><img src="https://cdn.simpleicons.org/spotify" width="28" alt="Spotify" /></a>
+<a href="https://www.reddit.com/user/k3gn/"><img src="https://cdn.simpleicons.org/reddit" width="28" alt="Reddit" /></a>
+<a href="mailto:kmru@tuta.io"><img src="https://cdn.simpleicons.org/tuta" width="28" alt="Email" /></a>
 </p>
 
 ```text
