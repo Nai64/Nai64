@@ -1,16 +1,26 @@
-## Hi there 👋
+<p align="center">
+<img src="img/head.jpg" alt="banner" />
+</p>
 
-<!--
-**Nai64/Nai64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=hi%2C+i%27m+nai" alt="Typing SVG" /></a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+<a href="https://linktr.ee/nai_music">Linktree</a> |
+<a href="https://discord.com/users/644085923943809043">Discord</a> |
+<a href="https://bandcamp.com/nai_dev">Bandcamp</a> |
+<a href="https://x.com/nnnaaiaii">X</a> |
+<a href="https://open.spotify.com/user/31oojozconl3ob3cgrlkqeomdrp4">Spotify</a> |
+<a href="https://www.reddit.com/user/k3gn/">Reddit</a> |
+<a href="mailto:kmru@tuta.io">Email</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```text
+Model  :  THUNDEROBOT 911X Wild Hunter G2D
+  CPU  :  12th Gen Intel Core i5-12450H
+  GPU  :  NVIDIA RTX 4050
+  RAM  :  32 GB
+Alias  :  nai
+   OS  :  Windows 11 Pro
+```
