@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-<a href="https://linktr.ee/nai_music"><img src="https://cdn.simpleicons.org/linktree" width="40" alt="Linktree" /></a>
-<a href="https://discord.com/users/644085923943809043"><img src="https://cdn.simpleicons.org/discord" width="40" alt="Discord" /></a>
-<a href="https://bandcamp.com/nai_dev"><img src="https://cdn.simpleicons.org/bandcamp" width="40" alt="Bandcamp" /></a>
-<a href="https://x.com/nnnaaiaii"><img src="https://cdn.simpleicons.org/x" width="40" alt="X" /></a>
-<a href="https://open.spotify.com/user/31oojozconl3ob3cgrlkqeomdrp4"><img src="https://cdn.simpleicons.org/spotify" width="40" alt="Spotify" /></a>
-<a href="https://www.reddit.com/user/k3gn/"><img src="https://cdn.simpleicons.org/reddit" width="40" alt="Reddit" /></a>
+<a href="https://linktr.ee/nai_music"><img src="https://cdn.simpleicons.org/linktree" width="40" alt="Linktree" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://discord.com/users/644085923943809043"><img src="https://cdn.simpleicons.org/discord" width="40" alt="Discord" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://bandcamp.com/nai_dev"><img src="https://cdn.simpleicons.org/bandcamp" width="40" alt="Bandcamp" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://x.com/nnnaaiaii"><img src="https://cdn.simpleicons.org/x" width="40" alt="X" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://open.spotify.com/user/31oojozconl3ob3cgrlkqeomdrp4"><img src="https://cdn.simpleicons.org/spotify" width="40" alt="Spotify" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.reddit.com/user/k3gn/"><img src="https://cdn.simpleicons.org/reddit" width="40" alt="Reddit" /></a>&nbsp;&nbsp;&nbsp;
 <a href="mailto:kmru@tuta.io"><img src="https://cdn.simpleicons.org/tuta" width="40" alt="Email" /></a>
 </p>
 
