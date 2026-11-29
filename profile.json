@@ -45,7 +45,7 @@
     "title": "About me",
     "items": [
       {
-        "icon": "person",
+        "icon": "code_xml",
         "label": "Developer"
       },
       {
@@ -53,8 +53,8 @@
         "label": "Multigenre artist"
       },
       {
-        "icon": "brand:bandcamp",
-        "label": "Retired game developer"
+        "icon": "sports_esports",
+        "label": "Game Developer"
       }
     ]
   },
