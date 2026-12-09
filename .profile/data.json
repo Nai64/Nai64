@@ -1,9 +1,9 @@
 {
- "key": "23438ab8",
- "stars": 832,
+ "key": "2d99dbd9",
+ "stars": 833,
  "contributions": 3947,
  "repos": 10,
- "followers": 8334,
+ "followers": 8347,
  "languages": [
   [
    "Kotlin",
@@ -165,7 +165,7 @@
    "url": "https://github.com/Nai64/Nai64ExtraPatches",
    "text": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
    "fork": false,
-   "stars": 73,
+   "stars": 74,
    "language": "Kotlin",
    "topics": [
     "adblocker",
@@ -296,7 +296,7 @@
    "url": "https://github.com/Nai64/Nai64ExtraPatches",
    "text": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
    "fork": false,
-   "stars": 73,
+   "stars": 74,
    "language": "Kotlin",
    "topics": [
     "adblocker",
