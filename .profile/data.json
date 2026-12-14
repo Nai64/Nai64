@@ -1,9 +1,9 @@
 {
- "key": "67daf7e9",
- "stars": 863,
+ "key": "8226f247",
+ "stars": 867,
  "contributions": 3947,
  "repos": 10,
- "followers": 8425,
+ "followers": 8432,
  "languages": [
   [
    "Kotlin",
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -133,7 +137,7 @@
    "url": "https://github.com/Nai64/Nai64Patches",
    "text": "A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks, hide root, force orientations and more, all from a single patcher.",
    "fork": false,
-   "stars": 647,
+   "stars": 648,
    "language": "Kotlin",
    "topics": [
     "adblocker",
@@ -153,7 +157,7 @@
    "url": "https://github.com/Nai64/Nai64ExtraPatches",
    "text": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
    "fork": false,
-   "stars": 87,
+   "stars": 89,
    "language": "Kotlin",
    "topics": [
     "adblocker",
@@ -244,7 +248,7 @@
    "url": "https://github.com/Nai64/Nai64Patches",
    "text": "A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks, hide root, force orientations and more, all from a single patcher.",
    "fork": false,
-   "stars": 647,
+   "stars": 648,
    "language": "Kotlin",
    "topics": [
     "adblocker",
@@ -253,6 +257,26 @@
     "android-game",
     "cheat",
     "cheating",
+    "mod",
+    "modding",
+    "morphe",
+    "morphe-cli"
+   ]
+  },
+  {
+   "name": "Nai64ExtraPatches",
+   "url": "https://github.com/Nai64/Nai64ExtraPatches",
+   "text": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
+   "fork": false,
+   "stars": 89,
+   "language": "Kotlin",
+   "topics": [
+    "adblocker",
+    "ads",
+    "android",
+    "android-apps",
+    "android-game",
+    "bypass",
     "mod",
     "modding",
     "morphe",
@@ -277,26 +301,6 @@
     "music",
     "python",
     "software"
-   ]
-  },
-  {
-   "name": "Nai64ExtraPatches",
-   "url": "https://github.com/Nai64/Nai64ExtraPatches",
-   "text": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
-   "fork": false,
-   "stars": 87,
-   "language": "Kotlin",
-   "topics": [
-    "adblocker",
-    "ads",
-    "android",
-    "android-apps",
-    "android-game",
-    "bypass",
-    "mod",
-    "modding",
-    "morphe",
-    "morphe-cli"
    ]
   },
   {
@@ -349,21 +353,21 @@
    "topics": []
   },
   {
+   "name": "Nai64",
+   "url": "https://github.com/Nai64/Nai64",
+   "text": "profile",
+   "fork": false,
+   "stars": 3,
+   "language": null,
+   "topics": []
+  },
+  {
    "name": "pear-desktop",
    "url": "https://github.com/Nai64/pear-desktop",
    "text": "i fucking fixed last.fm that has been broken for centuries",
    "fork": true,
    "stars": 3,
    "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "Nai64",
-   "url": "https://github.com/Nai64/Nai64",
-   "text": "profile",
-   "fork": false,
-   "stars": 2,
-   "language": null,
    "topics": []
   },
   {
