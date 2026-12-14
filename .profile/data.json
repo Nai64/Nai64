@@ -1,9 +1,9 @@
 {
- "key": "8226f247",
- "stars": 867,
+ "key": "a76507c5",
+ "stars": 866,
  "contributions": 3947,
  "repos": 10,
- "followers": 8432,
+ "followers": 8442,
  "languages": [
   [
    "Kotlin",
@@ -137,7 +137,7 @@
    "url": "https://github.com/Nai64/Nai64Patches",
    "text": "A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks, hide root, force orientations and more, all from a single patcher.",
    "fork": false,
-   "stars": 648,
+   "stars": 647,
    "language": "Kotlin",
    "topics": [
     "adblocker",
@@ -248,7 +248,7 @@
    "url": "https://github.com/Nai64/Nai64Patches",
    "text": "A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks, hide root, force orientations and more, all from a single patcher.",
    "fork": false,
-   "stars": 648,
+   "stars": 647,
    "language": "Kotlin",
    "topics": [
     "adblocker",
