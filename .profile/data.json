@@ -1,9 +1,9 @@
 {
- "key": "b90b0d8a",
+ "key": "788ac0c4",
  "stars": 868,
  "contributions": 3964,
  "repos": 10,
- "followers": 8470,
+ "followers": 8475,
  "languages": [
   [
    "Kotlin",
@@ -128,9 +128,13 @@
    {
     "c": 17,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
