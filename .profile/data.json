@@ -1,9 +1,9 @@
 {
- "key": "490216e3",
+ "key": "d884a22a",
  "stars": 875,
  "contributions": 3964,
  "repos": 10,
- "followers": 8489,
+ "followers": 8493,
  "languages": [
   [
    "Kotlin",
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 18
  },
  "pins": [
