@@ -1,9 +1,9 @@
 {
- "key": "8f6a26bd",
- "stars": 875,
+ "key": "e3abf47d",
+ "stars": 876,
  "contributions": 3964,
  "repos": 10,
- "followers": 8516,
+ "followers": 8517,
  "languages": [
   [
    "Kotlin",
@@ -217,7 +217,7 @@
    "url": "https://github.com/Nai64/BandcampAutoUploader",
    "text": "Upload albums without needing the Bandcamp Pro with very fancy GUI! Includes cover art editor, auto metadata, tracklist manager, manage connected accounts and many more.",
    "fork": false,
-   "stars": 90,
+   "stars": 91,
    "language": "Python",
    "topics": [
     "audio",
@@ -308,7 +308,7 @@
    "url": "https://github.com/Nai64/BandcampAutoUploader",
    "text": "Upload albums without needing the Bandcamp Pro with very fancy GUI! Includes cover art editor, auto metadata, tracklist manager, manage connected accounts and many more.",
    "fork": false,
-   "stars": 90,
+   "stars": 91,
    "language": "Python",
    "topics": [
     "audio",
