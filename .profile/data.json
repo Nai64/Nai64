@@ -1,9 +1,9 @@
 {
- "key": "dd084db1",
- "stars": 877,
+ "key": "e32377d4",
+ "stars": 880,
  "contributions": 3964,
  "repos": 10,
- "followers": 8563,
+ "followers": 8568,
  "languages": [
   [
    "Kotlin",
@@ -141,7 +141,7 @@
    "url": "https://github.com/Nai64/Nai64Patches",
    "text": "A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks, hide root, force orientations and more, all from a single patcher.",
    "fork": false,
-   "stars": 649,
+   "stars": 651,
    "language": "Kotlin",
    "topics": [
     "adblocker",
@@ -161,7 +161,7 @@
    "url": "https://github.com/Nai64/Nai64ExtraPatches",
    "text": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
    "fork": false,
-   "stars": 92,
+   "stars": 93,
    "language": "Kotlin",
    "topics": [
     "adblocker",
@@ -252,7 +252,7 @@
    "url": "https://github.com/Nai64/Nai64Patches",
    "text": "A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks, hide root, force orientations and more, all from a single patcher.",
    "fork": false,
-   "stars": 649,
+   "stars": 651,
    "language": "Kotlin",
    "topics": [
     "adblocker",
@@ -272,7 +272,7 @@
    "url": "https://github.com/Nai64/Nai64ExtraPatches",
    "text": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
    "fork": false,
-   "stars": 92,
+   "stars": 93,
    "language": "Kotlin",
    "topics": [
     "adblocker",
