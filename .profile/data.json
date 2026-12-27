@@ -1,17 +1,13 @@
 {
- "key": "5f355856",
- "stars": 890,
+ "key": "5f48e9a9",
+ "stars": 798,
  "contributions": 3964,
- "repos": 10,
- "followers": 8607,
+ "repos": 9,
+ "followers": 8608,
  "languages": [
   [
    "Kotlin",
    1624543
-  ],
-  [
-   "Python",
-   1071564
   ],
   [
    "TypeScript",
@@ -30,8 +26,12 @@
    253719
   ],
   [
-   "Tcl",
-   79071
+   "Python",
+   25747
+  ],
+  [
+   "CSS",
+   15765
   ]
  ],
  "days": [
@@ -189,26 +189,6 @@
    ]
   },
   {
-   "name": "BandcampAutoUploader",
-   "url": "https://github.com/Nai64/BandcampAutoUploader",
-   "text": "Upload albums without needing the Bandcamp Pro with very fancy GUI! Includes cover art editor, auto metadata, tracklist manager, manage connected accounts and many more.",
-   "fork": false,
-   "stars": 92,
-   "language": "Python",
-   "topics": [
-    "audio",
-    "auto",
-    "automation",
-    "bandcamp",
-    "bandcamp-api",
-    "bandcamp-upload",
-    "management",
-    "music",
-    "python",
-    "software"
-   ]
-  },
-  {
    "name": "BandcoreAndroid",
    "url": "https://github.com/Nai64/BandcoreAndroid",
    "text": "Builds for the very very modded Bandcamp client for Android devices.",
@@ -277,26 +257,6 @@
     "modding",
     "morphe",
     "morphe-cli"
-   ]
-  },
-  {
-   "name": "BandcampAutoUploader",
-   "url": "https://github.com/Nai64/BandcampAutoUploader",
-   "text": "Upload albums without needing the Bandcamp Pro with very fancy GUI! Includes cover art editor, auto metadata, tracklist manager, manage connected accounts and many more.",
-   "fork": false,
-   "stars": 92,
-   "language": "Python",
-   "topics": [
-    "audio",
-    "auto",
-    "automation",
-    "bandcamp",
-    "bandcamp-api",
-    "bandcamp-upload",
-    "management",
-    "music",
-    "python",
-    "software"
    ]
   },
   {
