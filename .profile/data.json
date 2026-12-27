@@ -1,9 +1,9 @@
 {
- "key": "edad90bb",
- "stars": 886,
+ "key": "5f355856",
+ "stars": 890,
  "contributions": 3964,
  "repos": 10,
- "followers": 8603,
+ "followers": 8607,
  "languages": [
   [
    "Kotlin",
@@ -153,7 +153,7 @@
    "url": "https://github.com/Nai64/Nai64ExtraPatches",
    "text": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
    "fork": false,
-   "stars": 96,
+   "stars": 97,
    "language": "Kotlin",
    "topics": [
     "adblocker",
@@ -213,7 +213,7 @@
    "url": "https://github.com/Nai64/BandcoreAndroid",
    "text": "Builds for the very very modded Bandcamp client for Android devices.",
    "fork": false,
-   "stars": 10,
+   "stars": 11,
    "language": null,
    "topics": []
   },
@@ -264,7 +264,7 @@
    "url": "https://github.com/Nai64/Nai64ExtraPatches",
    "text": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
    "fork": false,
-   "stars": 96,
+   "stars": 97,
    "language": "Kotlin",
    "topics": [
     "adblocker",
@@ -344,7 +344,7 @@
    "url": "https://github.com/Nai64/BandcoreAndroid",
    "text": "Builds for the very very modded Bandcamp client for Android devices.",
    "fork": false,
-   "stars": 10,
+   "stars": 11,
    "language": null,
    "topics": []
   },
@@ -353,7 +353,7 @@
    "url": "https://github.com/Nai64/Nai64",
    "text": "profile",
    "fork": false,
-   "stars": 4,
+   "stars": 6,
    "language": null,
    "topics": []
   },
