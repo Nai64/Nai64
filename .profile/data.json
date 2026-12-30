@@ -1,9 +1,9 @@
 {
- "key": "4fa9e40f",
- "stars": 799,
- "contributions": 4054,
+ "key": "79258569",
+ "stars": 801,
+ "contributions": 4055,
  "repos": 9,
- "followers": 8632,
+ "followers": 8640,
  "languages": [
   [
    "Kotlin",
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 30,
     "today": true
    },
@@ -136,107 +136,17 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 18
  },
- "pins": [
-  {
-   "name": "Nai64Patches",
-   "url": "https://github.com/Nai64/Nai64Patches",
-   "text": "A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks, hide root, force orientations and more, all from a single patcher.",
-   "fork": false,
-   "stars": 649,
-   "language": "Kotlin",
-   "topics": [
-    "adblocker",
-    "ads",
-    "android",
-    "android-game",
-    "cheat",
-    "cheating",
-    "mod",
-    "modding",
-    "morphe",
-    "morphe-cli"
-   ]
-  },
-  {
-   "name": "Nai64ExtraPatches",
-   "url": "https://github.com/Nai64/Nai64ExtraPatches",
-   "text": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
-   "fork": false,
-   "stars": 99,
-   "language": "Kotlin",
-   "topics": [
-    "adblocker",
-    "ads",
-    "android",
-    "android-apps",
-    "android-game",
-    "bypass",
-    "mod",
-    "modding",
-    "morphe",
-    "morphe-cli"
-   ]
-  },
-  {
-   "name": "BandcoreDesktop",
-   "url": "https://github.com/Nai64/BandcoreDesktop",
-   "text": "Modern Bandcamp client for desktop: Last.fm, Discord, Download albums, Amoled design, Unlimited streaming and many more",
-   "fork": false,
-   "stars": 11,
-   "language": "TypeScript",
-   "topics": [
-    "audio",
-    "bandcamp",
-    "bandcamp-api",
-    "bandcamp-dl",
-    "bandcamp-downloader",
-    "bandcamp-player",
-    "bandcamp-ripper",
-    "client",
-    "desktop",
-    "music"
-   ]
-  },
-  {
-   "name": "BandcoreAndroid",
-   "url": "https://github.com/Nai64/BandcoreAndroid",
-   "text": "Builds for the very very modded Bandcamp client for Android devices.",
-   "fork": false,
-   "stars": 11,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "BandcampDownloaderFixed",
-   "url": "https://github.com/Nai64/BandcampDownloaderFixed",
-   "text": "A Windows app used to download albums from Bandcamp.",
-   "fork": false,
-   "stars": 20,
-   "language": "C#",
-   "topics": [
-    "album",
-    "audio-downloader",
-    "bandcamp",
-    "bandcamp-api",
-    "bandcamp-downloader",
-    "bandcamp-ripper",
-    "desktop",
-    "downloader",
-    "music",
-    "music-downloader"
-   ]
-  }
- ],
+ "pins": [],
  "all": [
   {
    "name": "Nai64Patches",
    "url": "https://github.com/Nai64/Nai64Patches",
    "text": "A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks, hide root, force orientations and more, all from a single patcher.",
    "fork": false,
-   "stars": 649,
+   "stars": 651,
    "language": "Kotlin",
    "topics": [
     "adblocker",
