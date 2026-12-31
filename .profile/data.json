@@ -1,9 +1,9 @@
 {
- "key": "5825d1cb",
- "stars": 807,
+ "key": "e1582bcb",
+ "stars": 842,
  "contributions": 4056,
  "repos": 10,
- "followers": 8653,
+ "followers": 8681,
  "languages": [
   [
    "Kotlin",
@@ -150,7 +150,7 @@
    "url": "https://github.com/Nai64/Nai64Patches",
    "text": "A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks, hide root, force orientations and more, all from a single patcher.",
    "fork": false,
-   "stars": 651,
+   "stars": 656,
    "language": "Kotlin",
    "topics": [
     "adblocker",
@@ -170,7 +170,7 @@
    "url": "https://github.com/Nai64/Nai64ExtraPatches",
    "text": "More than 700+ patches that unlock, spoof, strip and declutter Android apps and games. Skip ads and prompts, bypass root, license and integrity checks, strip telemetry, force orientation and more, all from a single patcher.",
    "fork": false,
-   "stars": 100,
+   "stars": 106,
    "language": "Kotlin",
    "topics": [
     "adblocker",
@@ -190,7 +190,7 @@
    "url": "https://github.com/Nai64/BandcampDownloaderFixed",
    "text": "A Windows app used to download albums from Bandcamp.",
    "fork": false,
-   "stars": 21,
+   "stars": 27,
    "language": "C#",
    "topics": [
     "album",
@@ -210,7 +210,7 @@
    "url": "https://github.com/Nai64/BandcoreDesktop",
    "text": "Modern Bandcamp client for desktop: Last.fm, Discord, Download albums, Amoled design, Unlimited streaming and many more",
    "fork": false,
-   "stars": 12,
+   "stars": 18,
    "language": "TypeScript",
    "topics": [
     "audio",
@@ -230,7 +230,7 @@
    "url": "https://github.com/Nai64/BandcoreAndroid",
    "text": "Builds for the very very modded Bandcamp client for Android devices.",
    "fork": false,
-   "stars": 12,
+   "stars": 18,
    "language": null,
    "topics": []
   },
@@ -239,7 +239,7 @@
    "url": "https://github.com/Nai64/Nai64",
    "text": "profile",
    "fork": false,
-   "stars": 7,
+   "stars": 13,
    "language": null,
    "topics": []
   },
